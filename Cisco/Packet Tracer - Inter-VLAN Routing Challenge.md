@@ -34,9 +34,9 @@ In this activity, you will demonstrate and reinforce your ability to implement i
 
 ## Process:
 
-In the first step, we need to assign IP addresses to R1 (router) and S1 (switch) basend on the provided addressing table. Before configuring anything else, we need to make sure that the interfaces are actually active, so we enable the physical ports with **no shutdown**. After that, we create the subinterfaces on R1 for each VLAN 10,20,30,88, and 99.
+In the first step, we need to assign IP addresses to R1 (router) and S1 (switch) based on the provided addressing table. Before configuring anything else, we need to make sure that the interfaces are actually active, so we enable the physical ports with **no shutdown**. After that, we create the subinterfaces on R1 for each VLAN 10,20,30,88, and 99.
 
-Every VLAN needs a gateway, and since the router is responsible for inter-VLAN routing, each subinterface represents one gateway address. To make that work, we need to tag each subinterface with **dot1q encapsulation**, using the correct VLAN ID so the router knows which VLAN belongs to what. Than we can assign the IP addresses from the table.
+Every VLAN needs a gateway, and since the router is responsible for inter-VLAN routing, each subinterface represents one gateway address. To make that work, we need to tag each subinterface with **dot1q encapsulation**, using the correct VLAN ID so the router knows which VLAN belongs to what. Then we can assign the IP addresses from the table.
 
 After that we move on to S1, where we create a interface VLAN 99, so the switch can be accessed remotely for management.
 
@@ -102,7 +102,7 @@ ip default-gateway 172.17.99.1
 
 ---
 
-In the third step, we need to create, name, and assign VLANs based on the VLAN and Post Assignments Table. We name the VLANs so it is easier to keep track, and than we assign the correct ports to each VLAN. We also need to make sure that the ports are in **access mode** because they are connected to end devices, and not network devices. Access mode sets the port to only belong to one VLAN.
+In the third step, we need to create, name, and assign VLANs based on the VLAN and Post Assignments Table. We name the VLANs so it is easier to keep track, and then we assign the correct ports to each VLAN. We also need to make sure that the ports are in **access mode** because they are connected to end devices, and not network devices. Access mode sets the port to only belong to one VLAN.
 
 #### S1 - Switch Configuration
 ```
