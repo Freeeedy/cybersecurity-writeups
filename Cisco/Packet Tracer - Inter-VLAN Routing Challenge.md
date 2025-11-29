@@ -154,15 +154,15 @@ interface gigabitEthernet 0/1
 
 Now, we need to make sure that all unused ports are administratively **down**. We do that to make the switch more secure and prevent unused ports from being misused.
 
-**Image of ports on S1:**
-
-<img width="250" height="300" alt="Image" src="https://github.com/user-attachments/assets/54d4f3f2-1c8b-4c8f-82f2-144e7338a97e" />
-
 #### S1 - Switch Configuration
 ```
 interface range f0/1 - 5 , f0/7 - 10, f0/12 - 17, f0/19 - 24 , g0/2
  shutdown
 ```
+
+<img width="250" height="300" alt="Image" src="https://github.com/user-attachments/assets/54d4f3f2-1c8b-4c8f-82f2-144e7338a97e" />
+
+*Unused ports are administratively down while active ports remain up.*
 
 ---
 
