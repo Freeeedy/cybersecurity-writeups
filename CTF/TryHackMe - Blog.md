@@ -24,7 +24,7 @@ nmap -sV -p- -Pn 10.80.183.121
 ```
 - -sV = scan service versions
 - -p- = scan all ports
-- Pn = don't do initial ping check
+- -Pn = don't do initial ping check
 
 **Nmap output:**
 
