@@ -44,7 +44,7 @@ wpscan --url http://10.80.183.121 --enumerate u
 <img width="600" height="230" alt="Image" src="https://github.com/user-attachments/assets/b1002458-4bbc-4579-bff0-329177c63ca3" />
 <img width="800" height="100" alt="Image" src="https://github.com/user-attachments/assets/3de0fd39-5e39-4bed-a2e7-5caffd75afec" />
 
-Using WPScan's bruteforce function, I bruteforced password for both usernames. It took about 6 minutes but it successfully bruteforced the password for the username kwheel.
+Using WPScan's bruteforce function, I tried bruteforcing password for both usernames. It took about 6 minutes but it successfully bruteforced the password for the username kwheel.
 
 ```
 wpscan --url http://10.80.183.121 \
