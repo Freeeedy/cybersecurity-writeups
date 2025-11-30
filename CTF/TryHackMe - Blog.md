@@ -119,6 +119,7 @@ In the strings there were few interesting lines:
 - "admin"
 - "/bin/bash"
 - "Not an Admin"
+
 So i tried running the file again, but this time I added `admin=1`, as so:
 ```
 admin=1 /usr/sbin/checker
