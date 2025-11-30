@@ -30,7 +30,7 @@ nmap -sV -p- -Pn 10.80.183.121
 
 <img width="804" height="93" alt="Image" src="https://github.com/user-attachments/assets/8989272d-6d08-4e1f-a04a-d6cfc6997f90" />
 
-Then, I visited the Blog on port 80, and found out that it is a WordPress blog, that means that we can use tools like **[WPScan](https://wpscan.com/)** for further enumeration. Using WPScan we can scan for potential vulnerabilities, user info, and even bruteforce.
+Then, I visited the Blog on port 80, and found out that it is a WordPress blog, that means that we can use a tool like **[WPScan](https://wpscan.com/)** for further enumeration. Using WPScan we can scan for potential vulnerabilities, user info, and even bruteforce.
 
 Using WPScan, I looked for the WordPress version and for user credentials. And found out that the WordPress version is **5.0**, old vulnerable version, and 2 users, **bjoel** and **kwheel**.
 
