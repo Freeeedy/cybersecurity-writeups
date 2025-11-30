@@ -101,7 +101,7 @@ Nice! I got the meterpreter (interactive shell with powerful post-exploitation t
 
 ## Post-Exploitation
 
-Now let's go onto **privilege escalation**, first i used the command `shell`, to get into a standard shell. I used Python’s built‑in `pty` module to spawn a proper Bash shell:
+Now let's go onto **privilege escalation**, first i used the command `shell`, to get into a standard shell. Than I used Python’s built‑in `pty` module to spawn a proper Bash shell:
 ```
 python3 -c 'import pty; pty.spawn("/bin/bash")'
 ```
