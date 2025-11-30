@@ -81,7 +81,7 @@ search wordpress 5.0
 
 <img width="860" height="400" alt="Image" src="https://github.com/user-attachments/assets/6244baa7-b091-4a51-adae-64708555ca60" />
 
-For our task, I used **wp_crop_rce**, which is a WordPress Crop-image Shell Upload, perfect for out situation.
+For our task, I used **wp_crop_rce**, which is a WordPress Crop-image Shell Upload, perfect for our situation.
 
 ```
 use 0
