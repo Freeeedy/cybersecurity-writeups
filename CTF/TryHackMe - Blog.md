@@ -141,7 +141,7 @@ I didn't want to look for the flag one by one, so I used this command that does 
 ```
 find / -name user.txt 2>/dev/null
 ```
-That found another user.txt file hiding in the /`media/usb` directory.
+That found another user.txt file hiding in the `/media/usb` directory.
 
 <img width="457" height="63" alt="Image" src="https://github.com/user-attachments/assets/908fac17-d081-495a-8dc2-8c189fdc32c8" />
 
