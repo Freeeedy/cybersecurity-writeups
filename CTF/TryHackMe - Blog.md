@@ -1,4 +1,4 @@
-# TryHacMe - Blog
+# TryHackMe - Blog
 
 **Platform:** [TryHackMe](https://tryhackme.com/room/blog)
 
@@ -145,7 +145,7 @@ That found another user.txt file hiding in the `/media/usb` directory.
 
 <img width="457" height="63" alt="Image" src="https://github.com/user-attachments/assets/908fac17-d081-495a-8dc2-8c189fdc32c8" />
 
-And with that the room is done!
+And with that, the room is done!
 
 
 ## Answers:
