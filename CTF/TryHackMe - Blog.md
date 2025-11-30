@@ -95,7 +95,7 @@ set PASSWORD cutiepie1
 run
 ```
 
-<img width="1111" height="450" alt="Image" src="https://github.com/user-attachments/assets/32b45fa4-e17d-4810-8b88-3b24f6bd7173" />
+<img width="999" height="280" alt="Image" src="https://github.com/user-attachments/assets/f1c73561-2983-4389-8e7b-6cb98b658a58" />
 
 Nice! I got the meterpreter (interactive shell with powerful post-exploitation tools). 
 
